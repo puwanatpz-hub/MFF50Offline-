@@ -1,0 +1,22 @@
+name: MFF50Offline
+options:
+  bundleIdPrefix: com.phithan
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  MFF50Offline:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+        excludes:
+          - "Resources/**"
+    resources:
+      - path: Sources/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.phithan.mff50offline
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait"
+        CODE_SIGNING_ALLOWED: "NO"
