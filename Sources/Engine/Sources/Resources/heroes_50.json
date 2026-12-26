@@ -1,0 +1,192 @@
+[
+  {
+    "id": "thor",
+    "nameTH": "ธอร์",
+    "nameEN": "Thor",
+    "role": "dealer",
+    "isVillain": false,
+    "isMale": true,
+    "baseAttack": 4200,
+    "baseHP": 28000,
+    "leadDescTH": "+45% พลังโจมตีสายฟ้า",
+    "leadAllAtk": 0.15,
+    "leadEnergyAtk": 0.0,
+    "leadPhysicalAtk": 0.0,
+    "leadElementBonus": 0.45,
+    "leadElementTarget": "Lightning",
+    "leadVsMaleBonus": 0.0,
+    "passiveBossDmgBonus": 0.25,
+    "passiveGuaranteedCrit": 0.15,
+    "uniforms": [
+      {
+        "id": "thor_doomsday",
+        "name": "Doomsday",
+        "heroClass": "Universal",
+        "element": "Lightning",
+        "atkBonusPercent": 0.45,
+        "supportBossDmgBonus": 0.0,
+        "elementDmgBonus": 0.15,
+        "skills": [
+          { "id": 1, "name": "ค้อนฟาด", "cooldown": 6, "damagePercent": 240, "hits": 4, "isIFrame": false, "isCancelable": true, "defenseDown": 0.1, "accumulateBuff": 0.0 },
+          { "id": 2, "name": "สายฟ้าผ่า", "cooldown": 7, "damagePercent": 320, "hits": 5, "isIFrame": true, "isCancelable": true, "defenseDown": 0.15, "accumulateBuff": 0.0 },
+          { "id": 3, "name": "พายุอัสการ์ด", "cooldown": 9, "damagePercent": 420, "hits": 6, "isIFrame": true, "isCancelable": true, "defenseDown": 0.2, "accumulateBuff": 0.45 },
+          { "id": 4, "name": "พายุสายฟ้าหมุน", "cooldown": 11, "damagePercent": 580, "hits": 8, "isIFrame": true, "isCancelable": true, "defenseDown": 0.3, "accumulateBuff": 0.0 },
+          { "id": 5, "name": "พิโรธเทพสายฟ้า", "cooldown": 14, "damagePercent": 860, "hits": 10, "isIFrame": true, "isCancelable": false, "defenseDown": 0.45, "accumulateBuff": 0.0 },
+          { "id": 6, "name": "T3 สตอร์มเบรกเกอร์", "cooldown": 22, "damagePercent": 1450, "hits": 14, "isIFrame": true, "isCancelable": false, "defenseDown": 0.6, "accumulateBuff": 0.2 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hela",
+    "nameTH": "เฮล่า",
+    "nameEN": "Hela",
+    "role": "leader",
+    "isVillain": true,
+    "isMale": false,
+    "baseAttack": 4000,
+    "baseHP": 26500,
+    "leadDescTH": "+60% พลังโจมตีทั้งหมดให้ทีม",
+    "leadAllAtk": 0.60,
+    "leadEnergyAtk": 0.0,
+    "leadPhysicalAtk": 0.0,
+    "leadElementBonus": 0.0,
+    "leadElementTarget": null,
+    "leadVsMaleBonus": 0.0,
+    "passiveBossDmgBonus": 0.35,
+    "passiveGuaranteedCrit": 0.10,
+    "uniforms": [
+      {
+        "id": "hela_whatif",
+        "name": "What If...?",
+        "heroClass": "Universal",
+        "element": "Energy",
+        "atkBonusPercent": 0.40,
+        "supportBossDmgBonus": 0.35,
+        "elementDmgBonus": 0.0,
+        "skills": [
+          { "id": 1, "name": "หอกนรก", "cooldown": 6, "damagePercent": 250, "hits": 4, "isIFrame": false, "isCancelable": true, "defenseDown": 0.15, "accumulateBuff": 0.0 },
+          { "id": 2, "name": "ใบมีดเฮลไฮม์", "cooldown": 7, "damagePercent": 340, "hits": 5, "isIFrame": true, "isCancelable": true, "defenseDown": 0.2, "accumulateBuff": 0.0 },
+          { "id": 3, "name": "โล่มรณะ", "cooldown": 9, "damagePercent": 410, "hits": 5, "isIFrame": true, "isCancelable": true, "defenseDown": 0.25, "accumulateBuff": 0.40 },
+          { "id": 4, "name": "ฝนคมมีด", "cooldown": 11, "damagePercent": 610, "hits": 8, "isIFrame": true, "isCancelable": true, "defenseDown": 0.35, "accumulateBuff": 0.0 },
+          { "id": 5, "name": "คำพิพากษาแห่งความตาย", "cooldown": 14, "damagePercent": 880, "hits": 10, "isIFrame": true, "isCancelable": false, "defenseDown": 0.5, "accumulateBuff": 0.0 },
+          { "id": 6, "name": "T3 ราชินีแห่งความตาย", "cooldown": 22, "damagePercent": 1400, "hits": 12, "isIFrame": true, "isCancelable": false, "defenseDown": 0.6, "accumulateBuff": 0.15 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iron_man",
+    "nameTH": "ไอรอนแมน",
+    "nameEN": "Iron Man",
+    "role": "dealer",
+    "isVillain": false,
+    "isMale": true,
+    "baseAttack": 4050,
+    "baseHP": 26000,
+    "leadDescTH": "+35% พลังโจมตีพลังงาน",
+    "leadAllAtk": 0.10,
+    "leadEnergyAtk": 0.35,
+    "leadPhysicalAtk": 0.0,
+    "leadElementBonus": 0.0,
+    "leadElementTarget": null,
+    "leadVsMaleBonus": 0.0,
+    "passiveBossDmgBonus": 0.20,
+    "passiveGuaranteedCrit": 0.15,
+    "uniforms": [
+      {
+        "id": "im_model_nil",
+        "name": "Model Nil",
+        "heroClass": "Blast",
+        "element": "Energy",
+        "atkBonusPercent": 0.40,
+        "supportBossDmgBonus": 0.0,
+        "elementDmgBonus": 0.0,
+        "skills": [
+          { "id": 1, "name": "รีพัลเซอร์คู่", "cooldown": 5, "damagePercent": 220, "hits": 4, "isIFrame": false, "isCancelable": true, "defenseDown": 0.1, "accumulateBuff": 0.0 },
+          { "id": 2, "name": "มิสไซล์ฝูง", "cooldown": 7, "damagePercent": 330, "hits": 6, "isIFrame": true, "isCancelable": true, "defenseDown": 0.15, "accumulateBuff": 0.0 },
+          { "id": 3, "name": "บาเรียนาโน", "cooldown": 9, "damagePercent": 390, "hits": 4, "isIFrame": true, "isCancelable": true, "defenseDown": 0.2, "accumulateBuff": 0.45 },
+          { "id": 4, "name": "โดรนถล่ม", "cooldown": 11, "damagePercent": 560, "hits": 7, "isIFrame": true, "isCancelable": true, "defenseDown": 0.3, "accumulateBuff": 0.0 },
+          { "id": 5, "name": "ยูนิบีมเต็มกำลัง", "cooldown": 14, "damagePercent": 840, "hits": 9, "isIFrame": true, "isCancelable": false, "defenseDown": 0.45, "accumulateBuff": 0.0 },
+          { "id": 6, "name": "T3 ระเบิดรวมพลังงาน", "cooldown": 22, "damagePercent": 1380, "hits": 12, "isIFrame": true, "isCancelable": false, "defenseDown": 0.55, "accumulateBuff": 0.2 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shuri",
+    "nameTH": "ชูรี่",
+    "nameEN": "Shuri",
+    "role": "support",
+    "isVillain": false,
+    "isMale": false,
+    "baseAttack": 3600,
+    "baseHP": 25000,
+    "leadDescTH": "+30% พลังโจมตีทั้งหมด",
+    "leadAllAtk": 0.30,
+    "leadEnergyAtk": 0.0,
+    "leadPhysicalAtk": 0.0,
+    "leadElementBonus": 0.0,
+    "leadElementTarget": null,
+    "leadVsMaleBonus": 0.0,
+    "passiveBossDmgBonus": 0.55,
+    "passiveGuaranteedCrit": 0.10,
+    "uniforms": [
+      {
+        "id": "shuri_wf",
+        "name": "Wakanda Forever",
+        "heroClass": "Speed",
+        "element": "Physical",
+        "atkBonusPercent": 0.35,
+        "supportBossDmgBonus": 0.55,
+        "elementDmgBonus": 0.0,
+        "skills": [
+          { "id": 1, "name": "หอกไวเบรเนียม", "cooldown": 6, "damagePercent": 220, "hits": 3, "isIFrame": false, "isCancelable": true, "defenseDown": 0.1, "accumulateBuff": 0.0 },
+          { "id": 2, "name": "ถุงมือโซนิค", "cooldown": 7, "damagePercent": 300, "hits": 4, "isIFrame": true, "isCancelable": true, "defenseDown": 0.15, "accumulateBuff": 0.0 },
+          { "id": 3, "name": "โล่พลังงาน", "cooldown": 9, "damagePercent": 360, "hits": 4, "isIFrame": true, "isCancelable": true, "defenseDown": 0.2, "accumulateBuff": 0.30 },
+          { "id": 4, "name": "พายุไวเบรเนียม", "cooldown": 11, "damagePercent": 510, "hits": 6, "isIFrame": true, "isCancelable": true, "defenseDown": 0.3, "accumulateBuff": 0.0 },
+          { "id": 5, "name": "พายุแบล็กแพนเธอร์", "cooldown": 14, "damagePercent": 740, "hits": 8, "isIFrame": true, "isCancelable": false, "defenseDown": 0.4, "accumulateBuff": 0.0 },
+          { "id": 6, "name": "T3 ราชินีวาคานด้า", "cooldown": 22, "damagePercent": 1200, "hits": 10, "isIFrame": true, "isCancelable": false, "defenseDown": 0.5, "accumulateBuff": 0.1 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doctor_strange",
+    "nameTH": "หมอแปลก",
+    "nameEN": "Doctor Strange",
+    "role": "dealer",
+    "isVillain": false,
+    "isMale": true,
+    "baseAttack": 4300,
+    "baseHP": 27000,
+    "leadDescTH": "+40% พลังโจมตีพลังงาน",
+    "leadAllAtk": 0.10,
+    "leadEnergyAtk": 0.40,
+    "leadPhysicalAtk": 0.0,
+    "leadElementBonus": 0.0,
+    "leadElementTarget": null,
+    "leadVsMaleBonus": 0.0,
+    "passiveBossDmgBonus": 0.25,
+    "passiveGuaranteedCrit": 0.15,
+    "uniforms": [
+      {
+        "id": "ds_death",
+        "name": "Death of Doctor Strange",
+        "heroClass": "Blast",
+        "element": "Energy",
+        "atkBonusPercent": 0.45,
+        "supportBossDmgBonus": 0.0,
+        "elementDmgBonus": 0.0,
+        "skills": [
+          { "id": 1, "name": "ดาบมิติ", "cooldown": 5, "damagePercent": 260, "hits": 4, "isIFrame": false, "isCancelable": true, "defenseDown": 0.15, "accumulateBuff": 0.0 },
+          { "id": 2, "name": "วงแหวนวิศันตี", "cooldown": 7, "damagePercent": 350, "hits": 5, "isIFrame": true, "isCancelable": true, "defenseDown": 0.2, "accumulateBuff": 0.0 },
+          { "id": 3, "name": "ผนึกเวลา", "cooldown": 9, "damagePercent": 430, "hits": 5, "isIFrame": true, "isCancelable": true, "defenseDown": 0.3, "accumulateBuff": 0.45 },
+          { "id": 4, "name": "พายุอสูร", "cooldown": 11, "damagePercent": 640, "hits": 8, "isIFrame": true, "isCancelable": true, "defenseDown": 0.4, "accumulateBuff": 0.0 },
+          { "id": 5, "name": "อาคมสูงสุด", "cooldown": 14, "damagePercent": 920, "hits": 10, "isIFrame": true, "isCancelable": false, "defenseDown": 0.55, "accumulateBuff": 0.0 },
+          { "id": 6, "name": "T3 ดวงตาแห่งอกามอตโต้", "cooldown": 22, "damagePercent": 1520, "hits": 13, "isIFrame": true, "isCancelable": false, "defenseDown": 0.65, "accumulateBuff": 0.2 }
+        ]
+      }
+    ]
+  }
+]
