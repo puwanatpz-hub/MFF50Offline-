@@ -1,0 +1,35 @@
+name: Build Unsigned IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode Project
+        run: xcodegen generate
+      - name: Build iOS App
+        run: |
+          xcodebuild \
+            -project MFF50Offline.xcodeproj \
+            -scheme MFF50Offline \
+            -sdk iphoneos \
+            -configuration Release \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+      - name: Package IPA
+        run: |
+          APP_PATH=$(find ~/Library/Developer/Xcode/DerivedData -name "MFF50Offline.app" -type d | head -n 1)
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r MFF50Offline-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MFF50Offline-ipa
+          path: MFF50Offline-unsigned.ipa
